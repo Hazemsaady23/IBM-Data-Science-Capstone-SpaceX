@@ -35,4 +35,4 @@ python spacex_dash_app.py   # open http://127.0.0.1:8050
 Python, pandas, NumPy, requests, BeautifulSoup, SQLite, Matplotlib, Seaborn, Folium, Plotly Dash, scikit-learn.
 
 ## Author
-Ahmed Ismail Abdrabo
+Hazem Mahmoud
